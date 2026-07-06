@@ -1,4 +1,4 @@
 //sum.h
 #pragma once
 
-int_sum(int n);
+int sum(int n);
